@@ -1,3 +1,3 @@
 fn main() {
-    println!("¡Hola, Rust!");
+    println!("¡Hola, Mundo!");
 }
